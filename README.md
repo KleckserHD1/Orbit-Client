@@ -29,7 +29,7 @@
 | 👤 **Player profiles** | Portrait, platform, FPS, ping, mods and past names at a glance |
 | 🛡️ **Moderation** | Mute, report with Gorilla Tag's own reasons, V.I.M. block and silence, auto re-block |
 | 🕘 **History & friends** | Every player you met, name tracking, friends that never get flagged |
-| 🎥 **Creator tools** | YouTube live chat in VR, streamer mode and stream stats |
+| 🎥 **Creator tools** | YouTube live chat on your wrist, Creator badge, streamer mode and stream stats |
 | 🎨 **Make it yours** | Themes, accent colors, fonts, sound packs and a clean glass UI |
 
 ## 💎 Plans
@@ -43,7 +43,8 @@
 | Shared cheater database | | ✅ | ✅ |
 | History, name tracking & friends | | ✅ | ✅ |
 | Premium themes | | ✅ | ✅ |
-| YouTube live chat in VR | | | ✅ |
+| YouTube live chat on your wrist | | | ✅ |
+| Creator badge | | | ✅ |
 | Streamer mode & early access | | | ✅ |
 
 👉 **[Get a plan on Ko-fi](https://ko-fi.com/orbitclient)**
