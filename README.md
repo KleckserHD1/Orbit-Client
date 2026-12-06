@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_NAME/orbit-client/releases/latest"><img src="https://img.shields.io/github/v/release/YOUR_GITHUB_NAME/orbit-client?style=for-the-badge&color=8CCBFF&labelColor=0B0D12&label=Version" alt="Version"></a>
-  <a href="https://github.com/YOUR_GITHUB_NAME/orbit-client/releases"><img src="https://img.shields.io/github/downloads/YOUR_GITHUB_NAME/orbit-client/total?style=for-the-badge&color=B79CFF&labelColor=0B0D12&label=Downloads" alt="Downloads"></a>
-  <a href="YOUR_DISCORD_INVITE"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B0D12" alt="Discord"></a>
+  <a href="https://github.com/KleckserHD1/Orbit-Client/releases/latest"><img src="https://img.shields.io/github/v/release/KleckserHD1/Orbit-Client?style=for-the-badge&color=8CCBFF&labelColor=0B0D12&label=Version" alt="Version"></a>
+  <a href="https://github.com/KleckserHD1/Orbit-Client/releases"><img src="https://img.shields.io/github/downloads/KleckserHD1/Orbit-Client/total?style=for-the-badge&color=B79CFF&labelColor=0B0D12&label=Downloads" alt="Downloads"></a>
+  <a href="https://discord.gg/BVrDzfAskM"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B0D12" alt="Discord"></a>
   <a href="https://ko-fi.com/orbitclient"><img src="https://img.shields.io/badge/Ko--fi-Plans-FF8FAB?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0B0D12" alt="Ko-fi"></a>
 </p>
 
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_NAME/orbit-client/releases/latest"><b>⬇ Download the launcher</b></a>
+  <a href="https://github.com/KleckserHD1/Orbit-Client/releases/latest"><b>⬇ Download the launcher</b></a>
 </p>
 
 ---
@@ -52,8 +52,8 @@
 
 1. **Install BepInEx** in your Gorilla Tag folder and start the game once.
 2. **Subscribe on [Ko-fi](https://ko-fi.com/orbitclient)** and connect your Discord.
-3. **Join the [Orbit Discord](YOUR_DISCORD_INVITE)**. Ko-fi gives you your role automatically.
-4. **Download `OrbitLauncher.exe`** from the [latest release](https://github.com/YOUR_GITHUB_NAME/orbit-client/releases/latest).
+3. **Join the [Orbit Discord](https://discord.gg/BVrDzfAskM)**. Ko-fi gives you your role automatically.
+4. **Download `OrbitLauncher.exe`** from the [latest release](https://github.com/KleckserHD1/Orbit-Client/releases/latest).
 5. **Sign in with Discord** and press **Launch Gorilla Tag**.
 
 Open the menu in game with the **primary button on your left controller**, or **Q** on desktop.
@@ -89,7 +89,7 @@ Make sure Ko-fi gave you your role in the Discord, then sign out and back in on 
 
 ## 💬 Support
 
-Need help? Open a ticket in the **[Orbit Discord](YOUR_DISCORD_INVITE)**.
+Need help? Open a ticket in the **[Orbit Discord](https://discord.gg/BVrDzfAskM)**.
 
 ---
 
