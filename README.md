@@ -30,7 +30,9 @@
 | 🛡️ **Moderation** | Mute, report with Gorilla Tag's own reasons, V.I.M. block and silence, auto re-block |
 | 🕘 **History & friends** | Every player you met, name tracking, friends that never get flagged |
 | 🎥 **Creator tools** | YouTube live chat on your wrist, Creator badge, streamer mode and stream stats |
-| 🎨 **Make it yours** | Themes, accent colors, fonts, sound packs and a clean glass UI |
+| ❄️ **Animated themes** | Christmas with falling snow, snowy menu and twinkling lights, plus Sakura, Galaxy, Ocean, Ember, Aurora and Neon |
+| ✨ **Menu animations** | Pop, Slide, Flip, Unfold, Orbit and Fade, with cards that cascade in |
+| 🎨 **Make it yours** | Accent colors, fonts, sound packs and a clean glass UI |
 
 ## 💎 Plans
 
@@ -40,9 +42,10 @@
 | Live mod checker | ✅ | ✅ | ✅ |
 | Player list, platform, ping & FPS | ✅ | ✅ | ✅ |
 | Mute, report & block | ✅ | ✅ | ✅ |
+| Menu animations | ✅ | ✅ | ✅ |
 | Shared cheater database | | ✅ | ✅ |
 | History, name tracking & friends | | ✅ | ✅ |
-| Premium themes | | ✅ | ✅ |
+| 7 animated themes | | ✅ | ✅ |
 | YouTube live chat on your wrist | | | ✅ |
 | Creator badge | | | ✅ |
 | Streamer mode & early access | | | ✅ |
