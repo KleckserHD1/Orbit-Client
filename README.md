@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>Play safer. See every modder.</b><br>
-  Orbit scans every lobby, warns you about cheaters other players already caught and keeps them blocked for good.
+  Orbit scans every lobby, blocks crash attempts and gives creators a full camera with cinematic looks.
 </p>
 
 <p align="center">
@@ -22,33 +22,62 @@
 
 ## ✨ Features
 
+### 🔍 Checker
 | | |
 |---|---|
-| 🔍 **Live mod checker** | See who is modded in every lobby, with legal and illegal mods marked |
-| 🌐 **Shared cheater database** | Know who other Orbit users already flagged the moment they join |
-| 👤 **Player profiles** | Portrait, platform, FPS, ping, mods and past names at a glance |
-| 🛡️ **Moderation** | Mute, report with Gorilla Tag's own reasons, V.I.M. block and silence, auto re-block |
-| 🕘 **History & friends** | Every player you met, name tracking, friends that never get flagged |
-| 🎥 **Creator tools** | YouTube live chat on your wrist, Creator badge, streamer mode and stream stats |
-| ❄️ **Animated themes** | Christmas with falling snow, snowy menu and twinkling lights, plus Sakura, Galaxy, Ocean, Ember, Aurora and Neon |
-| ✨ **Menu animations** | Pop, Slide, Flip, Unfold, Orbit and Fade, with cards that cascade in |
-| 🎨 **Make it yours** | Accent colors, fonts, sound packs and a clean glass UI |
+| **Live mod checker** | Every modder in the lobby, flagged red, with the mod names they announce |
+| **Nametags** | Clean tags over every head with name, Steam or Meta icon and a mod dot |
+| **VR popups** | A card in your view when you join a lobby or a modder joins: *"Name has 2 mods"* |
+| **Moderation** | Mute, report with Gorilla Tag's own reasons, kick, block and silence (V.I.M.), auto re-block |
+| **Shared cheater database** | See who other Orbit users already caught the moment they join |
+| **History & friends** | Every player you met, name tracking, friends that never get flagged |
+
+### 🛡️ Anti-crash
+| | |
+|---|---|
+| **Flood protection** | Spammers and bot waves get ignored, muted and kicked |
+| **Crash blocking** | Fake voice data, forced kicks, room hijacks and broken objects are stopped before they hit you |
+| **Leave on crash** | Optional: get out of the lobby automatically when someone tries |
+| **Monke Blocks shield** | Hides lag-bomb blocks near you when your FPS tanks |
+
+### 🎥 Camera
+| | |
+|---|---|
+| **Modes** | First person, third person, selfie, spectate, freecam, orbit and **Auto Director** |
+| **Auto Director** | Films the lobby for you: picks shots, follows the action and cuts on tags |
+| **Hand cam** | A camera you grab, place, flip and leave floating, with live preview and photo button |
+| **Clean shots** | Smoothing, FOV, near clip, rig smoothing, hide head cosmetics and hide Orbit from the stream |
+| **Cinematic looks** | Sunset, Golden hour, Night, Storm, Winter, Cinematic, Film, Vibrant and more |
+| **Effects** | Real sunlight and shadows, sun rays, reflections, fog, lens flares, dust, water, focus blur, film grain, Ultra 4K |
+| **Fine tuning** | Saturation, vibrance, sharpness, brightness, contrast and time of day |
+
+### 🎨 Menu
+| | |
+|---|---|
+| **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora and Neon |
+| **Menu animations** | Pop, Slide, Flip, Unfold, Orbit and Fade |
+| **Creator tools** | YouTube live chat on your wrist, Super Chat alerts, Creator badge and streamer mode |
 
 ## 💎 Plans
 
 | | Base | Pro | Creator |
 |---|:---:|:---:|:---:|
 | **Price** | €3 / month | €5 / month | €10 / month |
-| Live mod checker | ✅ | ✅ | ✅ |
+| Live mod checker, nametags & VR popups | ✅ | ✅ | ✅ |
 | Player list, platform, ping & FPS | ✅ | ✅ | ✅ |
-| Mute, report & block | ✅ | ✅ | ✅ |
+| Mute, report, kick & block | ✅ | ✅ | ✅ |
+| Smooth first-person camera | ✅ | ✅ | ✅ |
 | Menu animations | ✅ | ✅ | ✅ |
 | Shared cheater database | | ✅ | ✅ |
 | History, name tracking & friends | | ✅ | ✅ |
-| 7 animated themes | | ✅ | ✅ |
+| Third person, selfie, spectate & freecam | | ✅ | ✅ |
+| Hand cam, rig smoothing & hide Orbit | | ✅ | ✅ |
+| Animated themes | | ✅ | ✅ |
+| Auto Director & orbit camera | | | ✅ |
+| Cinematic looks & effects | | | ✅ |
+| Anti-crash & leave on crash | | | ✅ |
 | YouTube live chat on your wrist | | | ✅ |
-| Creator badge | | | ✅ |
-| Streamer mode & early access | | | ✅ |
+| Creator badge, streamer mode & early access | | | ✅ |
 
 👉 **[Get a plan on Ko-fi](https://ko-fi.com/orbitclient)**
 
@@ -60,7 +89,7 @@
 4. **Download `OrbitLauncher.exe`** from the [latest release](https://github.com/KleckserHD1/Orbit-Client/releases/latest).
 5. **Sign in with Discord** and press **Launch Gorilla Tag**.
 
-Open the menu in game with the **primary button on your left controller**, or **Q** on desktop.
+Open the menu with the **primary button** on your menu hand (**X** or **A**), or **Q** on desktop. The other face button (**Y** or **B**) brings out the hand cam.
 
 > [!NOTE]
 > Windows may show **"Windows protected your PC"** the first time. Click **More info → Run anyway**. This happens with every new app that is not code-signed yet.
@@ -70,7 +99,7 @@ Open the menu in game with the **primary button on your left controller**, or **
 <details>
 <summary><b>Does Orbit change gameplay?</b></summary>
 <br>
-No. Orbit only reads lobby information and uses Gorilla Tag's own mute, report and block. Using any mod is still at your own risk.
+No. Orbit reads lobby information, uses Gorilla Tag's own mute, report, kick and block, and only changes what you see on your own screen. Using any mod is still at your own risk.
 </details>
 
 <details>
