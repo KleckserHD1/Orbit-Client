@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>Play safer. See every modder.</b><br>
-  Orbit scans every lobby, blocks crash attempts and gives creators a full camera with cinematic looks.
+  Orbit scans every lobby, blocks crash attempts and gives creators a full camera with clean effects.
 </p>
 
 <p align="center">
@@ -47,14 +47,22 @@
 | **Auto Director** | Films the lobby for you: picks shots, follows the action and cuts on tags |
 | **Hand cam** | A camera you grab, place, flip and leave floating, with live preview and photo button |
 | **Clean shots** | Smoothing, FOV, near clip, rig smoothing, hide head cosmetics and hide Orbit from the stream |
-| **Cinematic looks** | Sunset, Golden hour, Night, Storm, Winter, Cinematic, Film, Vibrant and more |
-| **Effects** | Real sunlight and shadows, sun rays, reflections, fog, lens flares, dust, water, focus blur, film grain, Ultra 4K |
-| **Fine tuning** | Saturation, vibrance, sharpness, brightness, contrast and time of day |
+| **Effects** | Real sunlight and shadows, sun rays, reflections, fog, lens flares, dust, water, focus blur, film grain, cinema bars and Ultra 4K, in your headset too |
+| **Fine tuning** | Saturation, vibrance, sharpness, brightness and contrast |
+
+### 🌦️ World
+| | |
+|---|---|
+| **Forecast** | See when the next rain comes and how long it lasts, read straight from the game |
+| **Time of day** | Follow the game or set your own time with a smooth slider |
+| **Day speed** | Pause the day or speed it up to 2x, 5x or 10x |
+| **Weather** | Keep it clear or make it rain, pick the rain strength and add lightning |
+| **Only for you** | Nobody else in the lobby is affected |
 
 ### 🎨 Menu
 | | |
 |---|---|
-| **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora and Neon |
+| **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora, Neon, Storm with rain and lightning, and Frost |
 | **Menu animations** | Pop, Slide, Flip, Unfold, Orbit and Fade |
 | **Creator tools** | YouTube live chat on your wrist, Super Chat alerts, Creator badge and streamer mode |
 
@@ -68,13 +76,15 @@
 | Mute, report, kick & block | ✅ | ✅ | ✅ |
 | Smooth first-person camera | ✅ | ✅ | ✅ |
 | Menu animations | ✅ | ✅ | ✅ |
+| World forecast | ✅ | ✅ | ✅ |
 | Shared cheater database | | ✅ | ✅ |
 | History, name tracking & friends | | ✅ | ✅ |
 | Third person, selfie, spectate & freecam | | ✅ | ✅ |
 | Hand cam, rig smoothing & hide Orbit | | ✅ | ✅ |
 | Animated themes | | ✅ | ✅ |
+| World: your own time, day speed, weather & lightning | | ✅ | ✅ |
 | Auto Director & orbit camera | | | ✅ |
-| Cinematic looks & effects | | | ✅ |
+| Effects: light, rays, fog, reflections & more | | | ✅ |
 | Anti-crash & leave on crash | | | ✅ |
 | YouTube live chat on your wrist | | | ✅ |
 | Creator badge, streamer mode & early access | | | ✅ |
