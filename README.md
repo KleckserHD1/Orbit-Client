@@ -28,7 +28,9 @@
 | **Live mod checker** | Every modder in the lobby, flagged red, with the mod names they announce |
 | **Nametags** | Clean tags over every head with name, Steam or Meta icon and a mod dot |
 | **VR popups** | A card in your view when you join a lobby or a modder joins: *"Name has 2 mods"* |
-| **Moderation** | Mute, report with Gorilla Tag's own reasons, kick, block and silence (V.I.M.), auto re-block |
+| **Moderation** | Mute or mute all, report with Gorilla Tag's own reasons, kick, block and silence (V.I.M.), auto re-block |
+| **Volume per player** | Turn any player down or up to 200%, saved for the next time you meet them |
+| **Player details** | Platform, FPS, ping, Gorilla Tag color code and how often you met them |
 | **Shared cheater database** | See who other Orbit users already caught the moment they join |
 | **History & friends** | Every player you met, name tracking, friends that never get flagged |
 
@@ -45,7 +47,8 @@
 |---|---|
 | **Modes** | First person, third person, selfie, spectate, freecam, orbit and **Auto Director** |
 | **Auto Director** | Films the lobby for you: picks shots, follows the action and cuts on tags |
-| **Hand cam** | A camera you grab, place, flip and leave floating, with live preview and photo button |
+| **Hand camera** | A camera you grab, place, flip and leave floating, with live preview and photo button |
+| **Multi cam** | Place two hand cameras and switch between them, auto switch, or split the stream screen in half |
 | **Clean shots** | Smoothing, FOV, near clip, rig smoothing, hide head cosmetics and hide Orbit from the stream |
 | **Effects** | Real sunlight and shadows, sun rays, reflections, fog, lens flares, dust, water, focus blur, film grain, cinema bars and Ultra 4K, in your headset too |
 | **Fine tuning** | Saturation, vibrance, sharpness, brightness and contrast |
@@ -65,6 +68,7 @@
 | **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora, Neon, Storm with rain and lightning, and Frost |
 | **Menu animations** | Pop, Slide, Flip, Unfold, Orbit and Fade |
 | **Creator tools** | YouTube live chat on your wrist, Super Chat alerts, Creator badge and streamer mode |
+| **Your buttons** | Pick your own VR button for the menu and hand camera, and your own keyboard key |
 
 ## 💎 Plans
 
@@ -72,16 +76,19 @@
 |---|:---:|:---:|:---:|
 | **Price** | €3 / month | €5 / month | €10 / month |
 | Live mod checker, nametags & VR popups | ✅ | ✅ | ✅ |
-| Player list, platform, ping & FPS | ✅ | ✅ | ✅ |
-| Mute, report, kick & block | ✅ | ✅ | ✅ |
+| Player list, platform, ping, FPS & color code | ✅ | ✅ | ✅ |
+| Mute, mute all, report, kick & block | ✅ | ✅ | ✅ |
+| Volume per player | ✅ | ✅ | ✅ |
+| Custom buttons | ✅ | ✅ | ✅ |
 | Smooth first-person camera | ✅ | ✅ | ✅ |
 | Menu animations | ✅ | ✅ | ✅ |
 | World forecast | ✅ | ✅ | ✅ |
 | Shared cheater database | | ✅ | ✅ |
 | History, name tracking & friends | | ✅ | ✅ |
 | Third person, selfie, spectate & freecam | | ✅ | ✅ |
-| Hand cam, rig smoothing & hide Orbit | | ✅ | ✅ |
-| Animated themes | | ✅ | ✅ |
+| Hand camera & Multi cam (switch or split screen) | | ✅ | ✅ |
+| Rig smoothing & hide Orbit | | ✅ | ✅ |
+| Animated themes incl. Storm & Frost | | ✅ | ✅ |
 | World: your own time, day speed, weather & lightning | | ✅ | ✅ |
 | Auto Director & orbit camera | | | ✅ |
 | Effects: light, rays, fog, reflections & more | | | ✅ |
@@ -99,7 +106,7 @@
 4. **Download `OrbitLauncher.exe`** from the [latest release](https://github.com/KleckserHD1/Orbit-Client/releases/latest).
 5. **Sign in with Discord** and press **Launch Gorilla Tag**.
 
-Open the menu with the **primary button** on your menu hand (**X** or **A**), or **Q** on desktop. The other face button (**Y** or **B**) brings out the hand cam.
+Open the menu with the **primary button** on your menu hand (**X** or **A**), or **Q** on desktop. The other face button (**Y** or **B**) brings out the hand camera. You can change all of these in **Settings → Buttons**.
 
 > [!NOTE]
 > Windows may show **"Windows protected your PC"** the first time. Click **More info → Run anyway**. This happens with every new app that is not code-signed yet.
