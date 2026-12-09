@@ -30,7 +30,8 @@
 | **VR popups** | A card in your view when you join a lobby or a modder joins: *"Name has 2 mods"* |
 | **Moderation** | Mute or mute all, report with Gorilla Tag's own reasons, kick, block and silence (V.I.M.), auto re-block |
 | **Volume per player** | Turn any player down or up to 200%, saved for the next time you meet them |
-| **Player details** | Platform, FPS, ping, Gorilla Tag color code and how often you met them |
+| **Focus** | Hear only one player: everyone else gets muted until you press Unfocus |
+| **Player details** | Platform, FPS, ping, which map they are on, Gorilla Tag color code and how often you met them |
 | **Shared cheater database** | See who other Orbit users already caught the moment they join |
 | **History & friends** | Every player you met, name tracking, friends that never get flagged |
 
@@ -76,7 +77,7 @@
 |---|:---:|:---:|:---:|
 | **Price** | €3 / month | €5 / month | €10 / month |
 | Live mod checker, nametags & VR popups | ✅ | ✅ | ✅ |
-| Player list, platform, ping, FPS & color code | ✅ | ✅ | ✅ |
+| Player list, platform, ping, FPS, map & color code | ✅ | ✅ | ✅ |
 | Mute, mute all, report, kick & block | ✅ | ✅ | ✅ |
 | Volume per player | ✅ | ✅ | ✅ |
 | Custom buttons | ✅ | ✅ | ✅ |
@@ -84,6 +85,7 @@
 | Menu animations | ✅ | ✅ | ✅ |
 | World forecast | ✅ | ✅ | ✅ |
 | Shared cheater database | | ✅ | ✅ |
+| Focus on one player | | ✅ | ✅ |
 | History, name tracking & friends | | ✅ | ✅ |
 | Third person, selfie, spectate & freecam | | ✅ | ✅ |
 | Hand camera & Multi cam (switch or split screen) | | ✅ | ✅ |
