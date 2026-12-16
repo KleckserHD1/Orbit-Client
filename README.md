@@ -26,7 +26,9 @@
 | | |
 |---|---|
 | **Live mod checker** | Every modder in the lobby, flagged red, with the mod names they announce |
+| **Mod menu detection** | Recognizes 35+ known mod menus by name, with a clear confidence label so nobody gets framed |
 | **Nametags** | Clean tags over every head with name, Steam or Meta icon and a mod dot |
+| **Orbit badges** | See who else uses Orbit: a small Orbit logo over their tag with badges like **CREATOR**, **PRO** and **EARLY** |
 | **VR popups** | A card in your view when you join a lobby or a modder joins: *"Name has 2 mods"* |
 | **Moderation** | Mute or mute all, report with Gorilla Tag's own reasons, kick, block and silence (V.I.M.), auto re-block |
 | **Volume per player** | Turn any player down or up to 200%, saved for the next time you meet them |
@@ -39,7 +41,7 @@
 | | |
 |---|---|
 | **Flood protection** | Spammers and bot waves get ignored, muted and kicked |
-| **Crash blocking** | Fake voice data, forced kicks, room hijacks and broken objects are stopped before they hit you |
+| **Crash blocking** | Fake voice data, voice info crashes, projectile spam, forced kicks, room hijacks and broken objects are stopped before they hit you |
 | **Leave on crash** | Optional: get out of the lobby automatically when someone tries |
 | **Monke Blocks shield** | Hides lag-bomb blocks near you when your FPS tanks |
 
@@ -67,22 +69,25 @@
 | | |
 |---|---|
 | **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora, Neon, Storm with rain and lightning, and Frost |
-| **Menu animations** | Pop, Slide, Flip, Unfold, Orbit and Fade |
+| **Menu animations** | A cinematic Intro, plus Pop, Slide, Flip, Unfold, Orbit and Fade |
+| **Music player** | See what's playing on Spotify and skip, pause or go back right from the menu |
 | **Creator tools** | YouTube live chat on your wrist, Super Chat alerts, Creator badge and streamer mode |
-| **Your buttons** | Pick your own VR button for the menu and hand camera, and your own keyboard key |
+| **Your buttons** | Pick your own VR button for the menu and hand camera, your own keyboard key, and double press to open so it never opens by accident |
 
 ## 💎 Plans
 
 | | Base | Pro | Creator |
 |---|:---:|:---:|:---:|
 | **Price** | €3 / month | €5 / month | €10 / month |
-| Live mod checker, nametags & VR popups | ✅ | ✅ | ✅ |
+| Live mod checker (names 35+ mod menus) | ✅ | ✅ | ✅ |
+| Nametags, VR popups & Orbit badges | ✅ | ✅ | ✅ |
 | Player list, platform, ping, FPS, map & color code | ✅ | ✅ | ✅ |
 | Mute, mute all, report, kick & block | ✅ | ✅ | ✅ |
 | Volume per player | ✅ | ✅ | ✅ |
-| Custom buttons | ✅ | ✅ | ✅ |
+| Music player (Spotify controls) | ✅ | ✅ | ✅ |
+| Custom buttons & double press to open | ✅ | ✅ | ✅ |
 | Smooth first-person camera | ✅ | ✅ | ✅ |
-| Menu animations | ✅ | ✅ | ✅ |
+| Menu animations incl. Intro | ✅ | ✅ | ✅ |
 | World forecast | ✅ | ✅ | ✅ |
 | Shared cheater database | | ✅ | ✅ |
 | Focus on one player | | ✅ | ✅ |
@@ -92,11 +97,14 @@
 | Rig smoothing & hide Orbit | | ✅ | ✅ |
 | Animated themes incl. Storm & Frost | | ✅ | ✅ |
 | World: your own time, day speed, weather & lightning | | ✅ | ✅ |
+| Pro badge | | ✅ | ✅ |
 | Auto Director & orbit camera | | | ✅ |
 | Effects: light, rays, fog, reflections & more | | | ✅ |
 | Anti-crash & leave on crash | | | ✅ |
 | YouTube live chat on your wrist | | | ✅ |
 | Creator badge, streamer mode & early access | | | ✅ |
+
+🌟 Get Orbit before **February 2027** and keep the **Early** badge forever.
 
 👉 **[Get a plan on Ko-fi](https://ko-fi.com/orbitclient)**
 
