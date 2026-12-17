@@ -81,6 +81,8 @@
 | **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora, Neon, Storm with rain and lightning, and Frost |
 | **Menu animations** | A cinematic Intro, plus Pop, Slide, Flip, Unfold, Orbit and Fade |
 | **Music player** | See what's playing on Spotify and skip, pause or go back right from the menu |
+| **Name styles** | Creators get special names other Orbit users see: Gradient, Rainbow, Glow, Shimmer, Gold, Fire, Ice and Neon |
+| **Name effects** | Stars, snow, sparks, petals, bubbles or an aura around your nametag |
 | **Creator tools** | YouTube live chat on your wrist, Super Chat alerts, Creator badge and streamer mode |
 | **Your buttons** | Pick your own VR button for the menu and hand camera, your own keyboard key, and double press to open so it never opens by accident |
 
@@ -111,6 +113,7 @@
 | World: your own time, day speed, weather & lightning | | ✅ | ✅ |
 | Pro badge | | ✅ | ✅ |
 | Voice commands | | | ✅ |
+| Name styles & name effects | | | ✅ |
 | Auto Director & orbit camera | | | ✅ |
 | Effect presets: light, rays, fog, reflections & more | | | ✅ |
 | Anti-crash & leave on crash | | | ✅ |
