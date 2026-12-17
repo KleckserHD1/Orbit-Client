@@ -36,6 +36,7 @@
 | **Player details** | Platform, FPS, ping, which map they are on, Gorilla Tag color code and how often you met them |
 | **Shared cheater database** | See who other Orbit users already caught the moment they join |
 | **History & friends** | Every player you met, name tracking, friends that never get flagged |
+| **See Orbit menus** | Watch other Orbit users use their menu as a hologram: their page, their pointer and every button they press. Turn it off anytime |
 
 ### 🛡️ Anti-crash
 | | |
@@ -53,7 +54,9 @@
 | **Hand camera** | A camera you grab, place, flip and leave floating, with live preview and photo button |
 | **Multi cam** | Place two hand cameras and switch between them, auto switch, or split the stream screen in half |
 | **Clean shots** | Smoothing, FOV, near clip, rig smoothing, hide head cosmetics and hide Orbit from the stream |
-| **Effects** | Real sunlight and shadows, sun rays, reflections, fog, lens flares, dust, water, focus blur, film grain, cinema bars and Ultra 4K, in your headset too |
+| **Effect presets** | One tap: Off, Clean, Cinema or Max, or customize every effect yourself |
+| **Effects** | Real sunlight and shadows, sun rays, reflections, fog, lens flares, dust, water, focus blur, film grain, cinema bars and Ultra 4K |
+| **Smooth in VR** | Heavy effects stay on the stream; your headset gets fog, rays and sky, and Orbit turns them down by itself if your FPS drops |
 | **Fine tuning** | Saturation, vibrance, sharpness, brightness and contrast |
 
 ### 🌦️ World
@@ -65,9 +68,16 @@
 | **Weather** | Keep it clear or make it rain, pick the rain strength and add lightning |
 | **Only for you** | Nobody else in the lobby is affected |
 
+### 🎤 Voice
+| | |
+|---|---|
+| **Mic tools** | Pick your microphone, push to talk or push to mute on any button |
+| **Voice commands** | Say *"Orbit"*, then a command: switch cameras, kick, block or mute a player, mute all, skip songs. Works offline, no setup |
+
 ### 🎨 Menu
 | | |
 |---|---|
+| **Clean design** | A calm, modern menu with simple settings sorted into sections |
 | **Animated themes** | Christmas with falling snow, Sakura, Galaxy, Ocean, Ember, Aurora, Neon, Storm with rain and lightning, and Frost |
 | **Menu animations** | A cinematic Intro, plus Pop, Slide, Flip, Unfold, Orbit and Fade |
 | **Music player** | See what's playing on Spotify and skip, pause or go back right from the menu |
@@ -81,9 +91,11 @@
 | **Price** | €3 / month | €5 / month | €10 / month |
 | Live mod checker (names 35+ mod menus) | ✅ | ✅ | ✅ |
 | Nametags, VR popups & Orbit badges | ✅ | ✅ | ✅ |
+| See other Orbit users' menus | ✅ | ✅ | ✅ |
 | Player list, platform, ping, FPS, map & color code | ✅ | ✅ | ✅ |
 | Mute, mute all, report, kick & block | ✅ | ✅ | ✅ |
 | Volume per player | ✅ | ✅ | ✅ |
+| Mic tools: pick your mic, push to talk & push to mute | ✅ | ✅ | ✅ |
 | Music player (Spotify controls) | ✅ | ✅ | ✅ |
 | Custom buttons & double press to open | ✅ | ✅ | ✅ |
 | Smooth first-person camera | ✅ | ✅ | ✅ |
@@ -98,8 +110,9 @@
 | Animated themes incl. Storm & Frost | | ✅ | ✅ |
 | World: your own time, day speed, weather & lightning | | ✅ | ✅ |
 | Pro badge | | ✅ | ✅ |
+| Voice commands | | | ✅ |
 | Auto Director & orbit camera | | | ✅ |
-| Effects: light, rays, fog, reflections & more | | | ✅ |
+| Effect presets: light, rays, fog, reflections & more | | | ✅ |
 | Anti-crash & leave on crash | | | ✅ |
 | YouTube live chat on your wrist | | | ✅ |
 | Creator badge, streamer mode & early access | | | ✅ |
