@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/KleckserHD1/Orbit-Client/releases/latest"><img src="https://img.shields.io/github/v/release/KleckserHD1/Orbit-Client?style=for-the-badge&color=8CCBFF&labelColor=0B0D12&label=Version" alt="Version"></a>
-  <a href="https://github.com/KleckserHD1/Orbit-Client/releases"><img src="https://img.shields.io/github/downloads/KleckserHD1/Orbit-Client/total?style=for-the-badge&color=B79CFF&labelColor=0B0D12&label=Downloads" alt="Downloads"></a>
+  <a href="https://github.com/KleckserHD1/Orbit-Client/releases/latest"><img src="https://img.shields.io/badge/Download-Launcher-B79CFF?style=for-the-badge&labelColor=0B0D12" alt="Download"></a>
   <a href="https://discord.gg/BVrDzfAskM"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B0D12" alt="Discord"></a>
   <a href="https://ko-fi.com/orbitclient"><img src="https://img.shields.io/badge/Ko--fi-Plans-FF8FAB?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0B0D12" alt="Ko-fi"></a>
 </p>
