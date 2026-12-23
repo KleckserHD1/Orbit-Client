@@ -50,11 +50,12 @@
 | **Rank up** | Your new emblem pops up big in VR when you reach a new rank |
 | **Fair rounds** | Only public Competitive infection lobbies with 7+ players count. No parties, no other mods, no cheaters in the lobby |
 
-### 🛡️ Anti-crash
+### 🛡️ Anti-crash & anti-lag
 | | |
 |---|---|
 | **Flood protection** | Spammers and bot waves get ignored, muted and kicked |
 | **Crash blocking** | Fake voice data, voice info crashes, projectile spam, forced kicks, room hijacks and broken objects are stopped before they hit you |
+| **Anti-lag** | Blocks lag guns: fake messages get thrown away, and Orbit tells you who tried it |
 | **Leave on crash** | Optional: get out of the lobby automatically when someone tries |
 | **Monke Blocks shield** | Hides lag-bomb blocks near you when your FPS tanks |
 
@@ -143,7 +144,7 @@
 | Auto Director & orbit camera | | | ✅ |
 | Effects: light rays, glow, fog, focus & more | | | ✅ |
 | OBS control from VR | | | ✅ |
-| Anti-crash & leave on crash | | | ✅ |
+| Anti-crash, anti-lag & leave on crash | | | ✅ |
 | YouTube live chat on your wrist | | | ✅ |
 | Creator badge, streamer mode & early access | | | ✅ |
 
