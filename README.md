@@ -32,6 +32,7 @@
 | **VR popups** | A card in your view when you join a lobby or a modder joins: *"Name has 2 mods"* |
 | **Moderation** | Mute or mute all, report with Gorilla Tag's own reasons, kick, block and silence (V.I.M.), auto re-block |
 | **Volume per player** | Turn any player down or up to 200%, saved for the next time you meet them |
+| **Voices slider** | One slider for the voice volume of the whole lobby |
 | **Focus** | Hear only one player: everyone else gets muted until you press Unfocus |
 | **Player details** | Platform, FPS, ping, which map they are on, Gorilla Tag color code and how often you met them |
 | **Shared cheater database** | See who other Orbit users already caught the moment they join |
@@ -146,17 +147,18 @@
 | YouTube live chat on your wrist | | | ✅ |
 | Creator badge, streamer mode & early access | | | ✅ |
 
+🎁 **Try Pro free for 3 days.** No card needed. Once per person, and your camera shows a small Orbit logo during the trial.
+
 🌟 Get Orbit before **February 2027** and keep the **Early** badge forever.
 
 👉 **[Get a plan on the Orbit website](https://orbit.kleckserhdvr.workers.dev)** or on **[Ko-fi](https://ko-fi.com/orbitclient)**
 
 ## 📥 Getting started
 
-1. **Install BepInEx** in your Gorilla Tag folder and start the game once.
-2. **Get a plan** on the [Orbit website](https://orbit.kleckserhdvr.workers.dev) (or [Ko-fi](https://ko-fi.com/orbitclient)) and sign in with Discord.
-3. **Join the [Orbit Discord](https://discord.gg/BVrDzfAskM)**. Your role arrives automatically.
-4. **Download `OrbitLauncher.exe`** from the [latest release](https://github.com/KleckserHD1/Orbit-Client/releases/latest).
-5. **Sign in with Discord** and press **Launch Gorilla Tag**.
+1. **Join the [Orbit Discord](https://discord.gg/BVrDzfAskM)**.
+2. **Download `OrbitLauncher.exe`** from the [latest release](https://github.com/KleckserHD1/Orbit-Client/releases/latest).
+3. **Sign in with Discord** and press **Start free trial**, or get a plan on the [Orbit website](https://orbit.kleckserhdvr.workers.dev) (or [Ko-fi](https://ko-fi.com/orbitclient)).
+4. Press **Launch**. If BepInEx is missing, the launcher installs it for you.
 
 Open the menu with the **primary button** on your menu hand (**X** or **A**), or **Q** on desktop. The other face button (**Y** or **B**) brings out the hand camera. You can change all of these in **Settings → Buttons**.
 
@@ -198,7 +200,7 @@ In OBS open <b>Tools → WebSocket Server Settings</b> and turn on <b>Enable Web
 <details>
 <summary><b>The launcher says "No plan".</b></summary>
 <br>
-Make sure Ko-fi gave you your role in the Discord, then sign out and back in on the launcher.
+Make sure you signed in with the Discord account you paid with and that you are in our Discord. Then press <b>I already paid</b> in the launcher.
 </details>
 
 ## 💬 Support
